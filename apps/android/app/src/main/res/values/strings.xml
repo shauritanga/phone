@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Phone Installment</string>
+    <string name="company_name">Acme Phones</string>
+    <string name="support_contact">+1 555 0100</string>
+    <string name="emergency_contact"></string>
+    <string name="device_admin_description">Allows Acme Phones to run this enrolled installment phone in transparent kiosk mode when payment status requires it.</string>
+</resources>
